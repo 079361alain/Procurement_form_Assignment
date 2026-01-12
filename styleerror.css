@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  text-align: centr;/*misspelling center */
+  
+
+}
+@media screen and(max-width:620px){
+  
+
+ .nav,.form,.loginform,.footer {
+    width: 100%;
+  }
+}
+nav { /* missing dot not notation at the start  for division*/
+    margin: 0;
+    padding: 10px;
+  background-color: antiquewhite /*  missing semi colon at the end ;*/
+  color: blue;
+   text-align: left;
+   display: flex;
+  
+  /*missing  clossing curly braces }*/
+
+  .nav_1{
+    text-align: right;
+  }
+
+
+
+.nav_bar {
+  color: rgb(255, 196, 198);
+}
+h1 {
+  color: blue;
+}
+
+.loginform {
+  margin: 10px;
+  padding: 10px;
+  width: 700px;
+  height: 400px;
+  justify-content: center;
+  display: flex;
+  gap: 1.5em;
+  text-align: center;
+  align-items: center;
+  border-radius: 8px;
+  border: 2px solid black;
+  font-family:Arial, Helvetica, sans-serif
+  
+}
+h2 {
+  pading: 0;/* missipelling padding */
+  background-color: antiquewhite;
+}
+button{
+    
+    border-radius: 10px;
+    font-weight: bold;
+    width: 80px;
+    height: 30px;
+
+}
+button:hover{
+    background-color:antiquewhite;
+    color:blue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer {
+  margin: 0;
+  padding: 0;
+  background-color: antiquewhite;
+}
+
+/*procuremnt records */
+.procurementform /* missing opening curly brace{ */
+  margin: 0;
+  padding:0;
+  justify-content: center;
+  display:flex;
+  gap: 6.5em;
+border: 10px;
+padding: 15px;
+border-radius: 1px;
+
+}
+.prorecord {
+  
+  margin: 0;
+  padding:0;
+  justify-content: center;
+  display:grid;
+  gap: 1em;
+border: 10px;
+padding: 15px;
+  background-color:rgb(211, 211, 211); 
+}
+
+.btn1{
+  gap: 1.5rem;
+}
+
+.table,th,td {
+border: 1px solid black;
+border-spacing: 0;
+border-collapse: collapse;
+
+/* missing closing curly brace }*/
